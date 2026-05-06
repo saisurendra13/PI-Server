@@ -1,0 +1,32 @@
+# =============================================================================
+# .gitignore — Pi Server Repository
+# =============================================================================
+
+# NEVER commit actual config files with real keys/secrets
+config/wg0.conf
+config/smb.conf
+/etc/wireguard/
+
+# Private keys — never commit these
+*.key
+privatekey
+publickey
+*.pem
+*.p12
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
